@@ -1,6 +1,6 @@
 # Ứng dụng thuật toán Học máy phân tích phản hồi người dùng trên các nền tảng mạng xã hội
 
-Repository chứa mã nguồn và dữ liệu thực nghiệm cho báo cáo cuối kì học phần **Nhập môn Học máy** (Trường Đại học Quy Nhơn).
+Repository chứa mã nguồn và dữ liệu thực nghiệm cho báo cáo cuối kì học phần **Nhập môn Học máy**.
 
 ## 1. Cấu trúc thư mục
 * `Code_Tiểu_Luận.ipynb`: Notebook cài đặt toàn bộ quy trình tiền xử lý dữ liệu, trích xuất đặc trưng, huấn luyện, đánh giá các mô hình và triển khai giao diện web thực nghiệm bằng Flask.
